@@ -1,0 +1,10 @@
+Color,Expected_LED,Lighting,Correct,Wrong_ID,Missed,White_LED_Frames,Total_Samples,Accuracy_Pct,Avg_Latency_ms,Avg_Box_WxH
+Red,RED,Normal Lab Light,20,0,0,0,20,100.0,43.8,153.4 x 103.2
+Red,RED,Dim / Shadowed,13,0,7,7,20,65.0,40.5,122.6 x 72.6
+Red,RED,Bright / Glare,20,0,0,0,20,100.0,43.75,186.5 x 94.1
+Green,GREEN,Normal Lab Light,20,0,0,0,20,100.0,44.35,136.4 x 140.8
+Green,GREEN,Dim / Shadowed,14,0,6,6,20,70.0,38.8,89.5 x 93.9
+Green,GREEN,Bright / Glare,20,0,0,0,20,100.0,43.8,189.0 x 139.0
+Blue,BLUE,Normal Lab Light,20,0,0,0,20,100.0,43.95,177.0 x 126.8
+Blue,BLUE,Dim / Shadowed,17,0,3,3,20,85.0,42.1,124.7 x 88.7
+Blue,BLUE,Bright / Glare,20,0,0,0,20,100.0,43.95,36.0 x 65.9
